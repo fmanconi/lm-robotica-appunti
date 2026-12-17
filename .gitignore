@@ -1,0 +1,37 @@
+# LaTeX build files
+*.aux
+*.log
+*.toc
+*.out
+*.lof
+*.lot
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.idx
+*.ilg
+*.ind
+*.nav
+*.snm
+*.vrb
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+build/
+
+# OS and editor
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+*~
+*.swp
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
