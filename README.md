@@ -6,7 +6,7 @@ are in red *Da verificare* boxes. Text is in Italian.
 
 | Course | PDF |
 |---|---|
-| _coming soon_ | |
+| Probabilità e processi stocastici (455AA) | [Probabilita-processi-stocastici-appunti.pdf](probabilita-processi-stocastici/Probabilita-processi-stocastici-appunti.pdf) |
 
 Each passage ends with its source in square brackets. `IA` marks explanations
 and links added from standard literature with the help of an AI assistant: read
